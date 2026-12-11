@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>병리학 — 림프종 정리본 (예시)</title>
+<style>
+  /* 용지: A4 가로. 세로가 필요하면 landscape 를 portrait 로. */
+  @page { size: A4 landscape; margin: 7mm; }
+  :root {
+    --red: #d1182b;      /* 족보 출제 */
+    --blue: #1f5fd6;     /* 말로만 강조 + 비유 */
+    --gray: #9a9a9a;     /* 강의록에만 있고 넘어감 */
+    --green: #178a3e;    /* 족보에만 있음 */
+    --tag: #c79a00;      /* 족보 태그: 인쇄해도 보이는 진한 노랑 */
+    --line: #c9c9c9;
+    --band: #f1f1f1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: #111;
+    font: 7pt/1.35 "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  h1 { font-size: 11pt; margin: 0 0 3pt; }
+  h2 { font-size: 9pt; margin: 8pt 0 3pt; }
+
+  /* 색: 셀 통째가 아니라 해당 문장·낱말에만 */
+  .r { color: var(--red); }
+  .b { color: var(--blue); }
+  .k { color: var(--gray); }
+  .g { color: var(--green); }
+  .tag { color: var(--tag); font-size: 5.5pt; font-weight: 600; margin-left: 2pt; white-space: nowrap; }
+
+  /* 단원 첫머리 개요 띠 */
+  .overview { background: var(--band); padding: 4pt 6pt; margin: 0 0 4pt; border-radius: 2pt; }
+
+  table.notes { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  table.notes th, table.notes td { border: 0.5pt solid var(--line); padding: 2pt 3pt; vertical-align: top; text-align: left; }
+  table.notes th { background: #222; color: #fff; font-weight: 600; }
+  table.notes td.cat { font-weight: 700; background: #fafafa; }
+  table.notes ul { margin: 0; padding-left: 9pt; }
+  table.notes li { margin: 0; }
+  .lbl { font-weight: 700; display: block; margin-top: 1.5pt; }
+  .lbl:first-child { margin-top: 0; }
+  /* 비교표만 있는 행: 표 전체 폭 */
+  tr.wide > td { padding: 3pt; background: #fff; }
+  table.cmp { width: 100%; border-collapse: collapse; }
+  table.cmp th, table.cmp td { border: 0.5pt solid var(--line); padding: 1.5pt 3pt; }
+  table.cmp th { background: var(--band); color: #111; font-weight: 600; }
+
+  /* 사진: 내용 칸 안, 글씨 옆. 빈 공간 없이 */
+  .fig { display: flex; gap: 3pt; align-items: flex-start; }
+  .fig img, .fig .ph { width: 42%; flex: none; border-radius: 1.5pt; }
+  .fig .ph { aspect-ratio: 4 / 3; background: #e4e4e4; color: #777; display: grid; place-items: center; font-size: 6pt; }
+  .fig .cap { flex: 1; }
+
+  /* 단서 → 답 */
+  table.clue { width: 100%; border-collapse: collapse; margin-top: 3pt; }
+  table.clue td { border-bottom: 0.5pt solid var(--line); padding: 1.5pt 3pt; }
+  table.clue td:first-child { width: 70%; }
+
+  /* 끝의 기출 모음은 새 쪽부터 */
+  section.appendix { break-before: page; }
+  .q { margin: 0 0 5pt; break-inside: avoid; }
+  .q .ans { color: #444; margin-top: 1pt; }
+
+  .legend { display: flex; gap: 8pt; margin: 0 0 4pt; }
+</style>
+</head>
+<body>
+<!--
+  이 파일은 정리본의 뼈대이자 예시다. 내용은 모양을 보여 주려고 지어낸 것이며 어느 학교 족보도 아니다.
+  색 클래스: r 빨강(족보) · b 파랑(말로만·비유) · k 회색(강의록에만) · g 초록(족보에만) · 검정은 클래스 없음.
+  족보 태그: <span class="tag">21-3</span> · 굵은 라벨: <span class="lbl">gross</span>
+-->
+
+<h1>병리학 · 림프종</h1>
+<div class="legend">
+  <span class="r">■ 족보</span><span class="b">■ 말로만·비유</span><span>■ 나머지</span><span class="k">■ 강의록에만</span><span class="g">■ 족보에만</span>
+</div>
+
+<div class="overview">
+  이 단원은 결국 <b>Hodgkin 과 non-Hodgkin 을 세포 소견으로 가르고, 염색체 전위로 아형을 맞히는지</b>를 묻는다.
+  <span class="b">교수님: "RS cell 그림 보고 이름 못 대면 이 단원 다 틀린 거예요."</span>
+</div>
+
+<table class="notes">
+  <colgroup>
+    <col style="width:6%"><col style="width:9%"><col style="width:11%"><col style="width:13%">
+    <col style="width:25%"><col style="width:16%"><col style="width:20%">
+  </colgroup>
+  <tr>
+    <th>분류</th><th>질환</th><th>원인·위험인자</th><th>병리기전</th><th>형태학적 소견</th><th>증상·임상</th><th>감별·기출 포인트</th>
+  </tr>
+  <tr>
+    <td class="cat" rowspan="2">Hodgkin</td>
+    <td>Nodular sclerosis</td>
+    <td colspan="2">
+      <ul>
+        <li>가장 흔한 아형</li>
+        <li class="k">EBV 연관은 낮음</li>
+      </ul>
+    </td>
+    <td>
+      <div class="fig">
+        <div class="ph">강의록 사진</div>
+        <div class="cap">
+          <span class="lbl">gross</span>콜라겐 띠가 결절을 나눔
+          <span class="lbl">micro</span><span class="r">Lacunar cell</span><span class="tag">21-3</span>
+        </div>
+      </div>
+    </td>
+    <td>
+      <ul>
+        <li>젊은 여성</li>
+        <li class="r">종격동 종괴</li>
+      </ul>
+    </td>
+    <td><span class="r">젊은 여성의 종격동 종괴에 lacunar cell 이 보이면 nodular sclerosis 다.</span><span class="tag">21-3 23-5</span></td>
+  </tr>
+  <tr>
+    <td>Mixed cellularity</td>
+    <td class="r">EBV 연관이 가장 강함<span class="tag">22-8</span></td>
+    <td class="b">RS cell 이 주변 염증세포를 불러 모은다 — "본인은 소수인데 동네를 다 끌고 오는 애"</td>
+    <td>
+      <span class="lbl">micro</span>배경에 호산구·형질세포가 섞인 다형 침윤, <span class="r">Reed-Sternberg cell</span><span class="tag">19-2</span>
+    </td>
+    <td>B 증상(발열·야간 발한·체중 감소)</td>
+    <td>RS cell 표지자: <span class="r">CD15+, CD30+, CD45−</span><span class="tag">형성 2</span></td>
+  </tr>
+  <tr>
+    <td class="cat" rowspan="2">Non-Hodgkin</td>
+    <td>Burkitt</td>
+    <td>
+      <ul>
+        <li>Endemic: EBV</li>
+        <li class="g">HIV 연관 아형</li>
+      </ul>
+    </td>
+    <td class="r">t(8;14) → MYC 과발현<span class="tag">20-11</span></td>
+    <td>
+      <div class="fig">
+        <div class="ph">강의록 사진</div>
+        <div class="cap"><span class="lbl">micro</span><span class="r">Starry sky</span><span class="tag">퀴즈 5</span><br>대식세포가 별처럼 흩어짐</div>
+      </div>
+    </td>
+    <td>
+      <ul>
+        <li>Endemic: 턱</li>
+        <li class="k">Sporadic: 복부</li>
+      </ul>
+    </td>
+    <td><span class="r">아이의 턱 종괴 + starry sky 면 Burkitt, 전위는 t(8;14) 다.</span><span class="tag">20-11 퀴즈 5</span></td>
+  </tr>
+  <tr>
+    <td>Follicular</td>
+    <td colspan="2"><span class="r">t(14;18) → BCL2 과발현, 세포자멸사가 막힘</span><span class="tag">22-4</span></td>
+    <td><span class="lbl">micro</span>결절(follicle) 모양 증식</td>
+    <td>느리게 진행(indolent)</td>
+    <td>BCL2 는 <span class="b">"죽지 않는 세포"</span>로 기억. 반응성 follicle 은 BCL2 음성이라 감별된다.</td>
+  </tr>
+  <tr class="wide">
+    <td colspan="7">
+      <table class="cmp">
+        <tr><th>비교</th><th>Hodgkin</th><th>Non-Hodgkin</th></tr>
+        <tr><td>퍼지는 방식</td><td class="r">이웃 림프절로 차례로<span class="tag">19-2</span></td><td>건너뛰며, 림프절 밖으로도</td></tr>
+        <tr><td>핵심 세포</td><td>RS cell(소수)</td><td>종양세포가 대부분</td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<h2>단서 → 답</h2>
+<table class="clue">
+  <tr><td>젊은 여성 · 종격동 종괴 · lacunar cell</td><td>Nodular sclerosis Hodgkin</td></tr>
+  <tr><td>CD15+, CD30+ · 올빼미 눈 같은 핵</td><td>Reed-Sternberg cell</td></tr>
+  <tr><td>아이 · 턱 · starry sky · t(8;14)</td><td>Burkitt lymphoma</td></tr>
+</table>
+
+<section class="appendix">
+  <h1>기출 모음 · 림프종</h1>
+  <div class="q">
+    <b>1.</b> (지어낸 예시 문항) 20세 여성이 종격동 종괴로 왔다. 생검에서 lacunar cell 이 보였다. 가장 가능성 높은 진단은?<span class="tag">21-3</span>
+    <div class="ans">답: Nodular sclerosis Hodgkin · 근거 칸: Hodgkin / Nodular sclerosis</div>
+  </div>
+  <div class="q">
+    <b>2.</b> (지어낸 예시 문항) Reed-Sternberg cell 에서 양성으로 나오는 표지자 두 개를 쓰시오.<span class="tag">형성 2</span>
+    <div class="ans">답: CD15, CD30 · 근거 칸: Mixed cellularity / 감별</div>
+  </div>
+</section>
+</body>
+</html>
