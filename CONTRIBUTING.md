@@ -37,7 +37,7 @@ Claude Code 에서 고친 저장소를 바로 써 볼 수 있어요.
 
 ```
 /plugin marketplace add ./
-/plugin install med-notes@antation-med-notes
+/plugin install med-notes@med-notes
 ```
 
 예시 정리본 모양은 `skills/med-notes/assets/template.html` 을 브라우저로 열어 보면 돼요.

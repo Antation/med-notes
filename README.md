@@ -35,7 +35,7 @@
 
 ```
 /plugin marketplace add Antation/med-notes
-/plugin install med-notes@antation-med-notes
+/plugin install med-notes@med-notes
 ```
 
 **Claude 앱(데스크톱·웹)**: [`skills/med-notes`](skills/med-notes) 폴더를 zip 으로 묶어 설정의 스킬 메뉴에서 올리면 돼요.

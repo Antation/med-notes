@@ -1,5 +1,5 @@
 {
-  "name": "antation-med-notes",
+  "name": "med-notes",
   "owner": { "name": "Antation", "url": "https://antation.com" },
   "metadata": { "description": "의대 시험용 정리본 스킬. 누구나 규칙을 고치거나 과목을 더할 수 있어요." },
   "plugins": [
