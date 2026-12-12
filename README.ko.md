@@ -34,7 +34,7 @@
 2. [`templates/plugin`](templates/plugin) 을 `plugins/<내 스킬 이름>/` 으로 복사해 채워요.
 3. PR 을 열어요. 이미 쓰던 스킬이 있다면 그 폴더를 그대로 넣어도 돼요.
 
-**PR 은 Antation 팀의 심사 후 머지돼요.** 머지되면 스킬 목록과 설치 목록에 올라가요. 자세한 기준은 [CONTRIBUTING.md](CONTRIBUTING.ko.md)에 있어요.
+**PR 은 Antation 팀의 심사 후 머지돼요.** 머지되면 스킬 목록과 설치 목록에 올라가요. 자세한 기준은 [CONTRIBUTING.ko.md](CONTRIBUTING.ko.md)에 있어요.
 기존 스킬을 고치는 PR(새 과목 틀, 규칙 수정)도 환영해요.
 
 **족보·강의록·전사본 원문은 올리지 마세요.** 이 저장소에는 스킬과 지어낸 예시만 둬요.
