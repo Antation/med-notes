@@ -1,8 +1,13 @@
 {
   "name": "my-notes",
   "version": "0.1.0",
-  "description": "이 스킬이 무엇을 만드는지 한 문장으로.",
-  "author": { "name": "GitHub 아이디" },
+  "description": "One sentence in English on what this skill makes. (뒤에 자기 언어를 붙여도 돼요)",
+  "author": {
+    "name": "GitHub 아이디"
+  },
   "license": "MIT",
-  "keywords": ["medical-school", "study-notes"]
+  "keywords": [
+    "medical-school",
+    "study-notes"
+  ]
 }

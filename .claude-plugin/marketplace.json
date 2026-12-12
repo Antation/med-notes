@@ -1,12 +1,17 @@
 {
   "name": "med-notes",
-  "owner": { "name": "Antation", "url": "https://antation.com" },
-  "metadata": { "description": "의대생을 위한 정리 노트 스킬 모음. 검토를 거친 스킬만 여기 올라가요." },
+  "owner": {
+    "name": "Antation",
+    "url": "https://antation.com"
+  },
+  "metadata": {
+    "description": "Study note skills for medical students, reviewed by the Antation team. 의대생을 위한 정리 노트 스킬 모음."
+  },
   "plugins": [
     {
       "name": "table-notes",
       "source": "./plugins/table-notes",
-      "description": "강의록·전사본·족보로 색 구분 표 정리본을 만든다."
+      "description": "Color-coded exam notes from slides, transcripts and past exams. 색 구분 표 정리본."
     }
   ]
 }

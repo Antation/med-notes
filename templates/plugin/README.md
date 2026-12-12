@@ -1,11 +1,13 @@
-# 스킬 이름
+# Skill name
 
-무엇을 만드는지 한 줄.
+**English** · [한국어](README.ko.md)
 
-## 쓰는 법
+What it makes, in one line.
 
-어떤 자료를 주고 뭐라고 말하면 되는지.
+## Usage
 
-## 예시
+What to give it and what to say.
 
-지어낸 내용으로 만든 결과 그림이나 몇 줄.
+## Example
+
+An image or a few lines of output, with made-up content.
