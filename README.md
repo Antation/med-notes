@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.png" alt="Antation Plugin OSS" width="100%"></p>
+
 # 의대생을 위한 정리 노트 스킬 · med-notes
 
 의대 시험공부용 정리 노트를 만들어 주는 Claude 스킬 모음이에요.
