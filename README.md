@@ -1,33 +1,15 @@
-# 의대 정리본 · med-notes
+# 의대생을 위한 정리 노트 스킬 · med-notes
 
-강의록·전사본·족보를 넣으면 **시험용 정리본**을 만들어 주는 Claude 스킬이에요.
-족보에 나온 것, 교수님이 말로만 강조한 것, 강의록에만 있고 넘어간 것을 색으로 갈라 한 장의 표로 묶어요.
+의대 시험공부용 정리 노트를 만들어 주는 Claude 스킬 모음이에요.
+강의록·전사본·족보를 넣으면 시험에 맞춘 정리본이 나와요.
 
-![예시 정리본 (지어낸 내용)](docs/example.png)
+**자기만의 정리 방식이 있다면 스킬로 만들어 PR 로 올려 주세요.** 검토해서 괜찮은 건 이 모음에 넣어 누구나 설치할 수 있게 공개해요.
 
-> 위 그림의 내용과 족보 번호는 모양을 보여 주려고 지어낸 것이에요.
+## 스킬 목록
 
-## 색
-
-| 색 | 뜻 |
-|---|---|
-| 🔴 빨강 | 족보·형성평가·종합퀴즈에 나온 내용. 옆에 노란 글씨로 `연도-번호` 태그 |
-| 🔵 파랑 | 강의록에 없이 교수님이 말로만 설명한 것, 비유 |
-| ⚫ 검정 | 나머지 |
-| ⚪ 회색 | 강의록에는 있지만 교수님이 언급 안 하고 넘어간 부분 |
-| 🟢 초록 | 족보에는 있지만 이번 강의록·전사본에는 없는 내용 |
-
-정리본이 끝나면 새 쪽부터 그 단원 기출 문항이 통째로 실려요. 전체 규칙은 [common.md](skills/med-notes/references/common.md)에 있어요.
-
-## 지금 있는 과목
-
-| 과목 | 파일 |
-|---|---|
-| 병리학 | [pathology.md](skills/med-notes/references/subjects/pathology.md) |
-| 약리학 | [pharmacology.md](skills/med-notes/references/subjects/pharmacology.md) |
-| 미생물학 | [microbiology.md](skills/med-notes/references/subjects/microbiology.md) |
-
-다른 과목은 공통 규칙으로 만들어져요. 과목 틀을 더해 주시면 다음 사람이 더 잘 써요([기여하기](CONTRIBUTING.md)).
+| 스킬 | 만드는 것 | 만든 사람 |
+|---|---|---|
+| [table-notes](plugins/table-notes) | 족보 출제·교수님 강조·강의록에만 있는 내용을 색으로 가른 표 정리본 (병리·약리·미생물 틀 포함) | Antation |
 
 ## 설치
 
@@ -35,33 +17,32 @@
 
 ```
 /plugin marketplace add Antation/med-notes
-/plugin install med-notes@med-notes
+/plugin install table-notes@med-notes
 ```
 
-**Claude 앱(데스크톱·웹)**: [`skills/med-notes`](skills/med-notes) 폴더를 zip 으로 묶어 설정의 스킬 메뉴에서 올리면 돼요.
+다른 스킬도 `/plugin install <스킬 이름>@med-notes` 로 깔면 돼요.
 
-## 쓰는 법
+**Claude 앱(데스크톱·웹)**: 원하는 스킬의 `plugins/<스킬>/skills/<스킬>` 폴더를 zip 으로 묶어 설정의 스킬 메뉴에서 올리면 돼요.
 
-강의록(PDF·PPT·사진), 전사본, 족보를 함께 주고 이렇게 말하면 돼요.
+## 스킬 올리기
 
-```
-병리 림프종 단원 정리본 만들어줘
-```
+1. 이 저장소를 포크해요.
+2. [`templates/plugin`](templates/plugin) 을 `plugins/<내 스킬 이름>/` 으로 복사해 채워요.
+3. PR 을 열어요. 이미 쓰던 스킬이 있다면 그 폴더를 그대로 넣어도 돼요.
 
-- 결과는 HTML 파일 하나예요. 브라우저에서 인쇄하면 A4 가로 PDF가 돼요.
-- 전사본이 없으면 파랑·회색은 못 가르고, 족보가 없으면 빨강·초록 없이 만들어요.
+관리자가 검토하고 합치면 스킬 목록과 설치 목록에 올라가요. 자세한 기준은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있어요.
+기존 스킬을 고치는 PR(새 과목 틀, 규칙 수정)도 환영해요.
 
-**[Antation](https://antation.com)을 쓰면** 아이패드로 녹음·필기한 강의를 Claude가 바로 읽어요. 강의록·전사본·교수님 강조를 따로 넣지 않아도 돼요.
+**족보·강의록·전사본 원문은 올리지 마세요.** 이 저장소에는 스킬과 지어낸 예시만 둬요.
 
-## 기여하기
+## Antation 과 함께 쓰기
 
-규칙을 고치거나 새 과목을 더하는 PR 을 환영해요. [CONTRIBUTING.md](CONTRIBUTING.md)를 먼저 읽어 주세요.
-**족보·강의록·전사본 원문은 올리지 마세요.** 이 저장소에는 규칙과 지어낸 예시만 둬요.
+[Antation](https://antation.com)을 쓰면 아이패드로 녹음·필기한 강의를 Claude 가 바로 읽어요. 강의록·전사본·교수님 강조를 따로 넣지 않아도 스킬이 거기서 자료를 가져와요.
 
 ## 라이선스
 
-MIT. Antation(Redelu)이 만들고 관리해요.
+MIT. 올라온 스킬도 MIT 로 공개돼요. Antation(Redelu)이 관리해요.
 
 ---
 
-**English.** A Claude skill that turns Korean medical school lecture slides, lecture transcripts and past exam questions (*jokbo*) into color-coded exam notes. Rules are written in Korean. Contributions of new subject templates are welcome.
+**English.** A collection of Claude skills for Korean medical students: exam notes built from lecture slides, transcripts and past exam questions (*jokbo*). Send your own note-making skill as a pull request; reviewed skills are added to the marketplace.

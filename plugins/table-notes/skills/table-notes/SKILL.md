@@ -1,9 +1,9 @@
 ---
-name: med-notes
+name: table-notes
 description: 의대 시험용 정리본을 만든다. 강의록(PDF·PPT·사진), 강의 전사본, 족보·형성평가·종합퀴즈를 받아, 족보 출제 내용·교수님이 말로만 강조한 내용·강의록에만 있고 넘어간 내용을 색으로 가른 표 정리본을 HTML(인쇄하면 PDF)로 만든다. "정리본 만들어줘", "족보 정리", "병리/약리/미생물 단원 정리", "강의록이랑 전사본으로 표 정리" 같은 요청에 쓴다. Use for Korean medical school exam study notes built from lecture slides, transcripts and past exam questions (jokbo).
 ---
 
-# 의대 정리본
+# 표 정리본
 
 강의록·전사본·족보를 한 장의 표 정리본으로 묶는다. 정리본의 값어치는 **무엇이 시험에 나오는지를 색으로 한눈에 보이게** 하는 데 있다. 색이 틀리면 정리본이 거짓말을 하게 되니, 색 판정을 가장 조심한다.
 
