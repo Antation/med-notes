@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/banner.png" alt="Antation Plugin OSS" width="100%"></p>
+<p align="center"><img src=".github/assets/banner.png" alt="Antation · Plugin Open Source" width="100%"></p>
 
 <p align="center"><a href="README.md">English</a> · <b>한국어</b></p>
 
